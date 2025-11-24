@@ -1,0 +1,8 @@
+{
+  "name": "AutoTech Pro Inspector",
+  "description": "Aplicativo profissional de checklist veicular com análise técnica detalhada e relatórios gerados por IA.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
